@@ -22,7 +22,7 @@ I am a B.Sc. Computer Science student at **RCC Institute of Information Technolo
 *   **Live Demo**: [smtrade.space](http://smtrade.space) (Interactive Streamlit Dashboard)
 *   **Core Systems**: Asynchronous WebSocket ingestion (Fyers API) with sub-100ms processing latency, vectorized technical indicator pipelines (Pandas/NumPy), and SQLite WAL concurrency.
 *   **Infrastructure**: Hosted 24/7 on AWS EC2, managed via `systemd` service daemons behind an Nginx reverse proxy.
-*   [👉 View Repository](https://github.com/Mat-rixMJ/Smart-Trade-)
+*   [👉 View Repository](https://github.com/Mat-rixMJ/Smart-Trade)
 
 #### 🛠️ **DevTracker** — *AI-Powered Developer Operations Platform*
 *Full-stack serverless developer metrics and sprint tracking dashboard.*
@@ -92,12 +92,12 @@ I am a B.Sc. Computer Science student at **RCC Institute of Information Technolo
 ### 📊 GitHub Stats & Metrics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mat-rixMJ&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" alt="Manoj's GitHub Stats" width="48%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mat-rixMJ&layout=compact&theme=tokyonight&hide_border=true" alt="Manoj's Top Languages" width="48%"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Mat-rixMJ&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" alt="Manoj's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mat-rixMJ&layout=compact&theme=tokyonight&hide_border=true" alt="Manoj's Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mat-rixMJ&theme=tokyonight&hide_border=true" alt="Manoj's Git Streak" width="98%"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mat-rixMJ&theme=tokyonight&hide_border=true" alt="Manoj's Git Streak" />
 </p>
 
 ---
