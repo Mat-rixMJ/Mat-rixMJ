@@ -23,6 +23,16 @@ I am a B.Sc. Computer Science student at **RCC Institute of Information Technolo
 *   **Core Systems**: Asynchronous WebSocket ingestion (Fyers API) with sub-100ms processing latency, vectorized technical indicator pipelines (Pandas/NumPy), and SQLite WAL concurrency.
 *   **Infrastructure**: Hosted 24/7 on AWS EC2, managed via `systemd` service daemons behind an Nginx reverse proxy.
 *   [👉 View Repository](https://github.com/Mat-rixMJ/Smart-Trade)
+*   **Multi-Regime Backtesting & Out-of-Sample Performance (God Mode v15 Pro vs. Baseline)**:
+    *God Mode Pro leverages an ML-based confidence filter to bypass high-fee/flat-market noise (runs include exact Dhan intraday transaction fees and 0.05% slippage):*
+    
+    | Regime (Period) | Baseline Trades (WR) | God Mode Trades (WR) | Baseline Return (DD) | God Mode Return (DD) | Status |
+    | :--- | :---: | :---: | :---: | :---: | :---: |
+    | **Crash 2020** | 546 (48.0%) | 377 (65.3%) | -83.3% (69.3%) | **+164.2% (8.5%)** | 🟢 PASS |
+    | **Bull 2021** | 586 (41.6%) | 361 (62.3%) | -93.0% (94.6%) | **+98.1% (5.7%)** | 🟢 PASS |
+    | **Bear 2022** | 619 (52.0%) | 346 (72.5%) | -60.1% (57.6%) | **+158.0% (3.8%)** | 🟢 PASS |
+    | **Sideways 2023** | 728 (42.4%) | 447 (59.1%) | -82.3% (95.2%) | **+46.8% (9.2%)** | 🟢 PASS |
+    | **Paper Trade (OOS)** | 79 (51.9%) | 42 (69.0%) | -3.4% (8.8%) | **+19.6% (3.5%)** | 🟢 PASS |
 
 #### 🛠️ **DevTracker** — *AI-Powered Developer Operations Platform*
 *Full-stack serverless developer metrics and sprint tracking dashboard.*
