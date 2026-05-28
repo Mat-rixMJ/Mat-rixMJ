@@ -23,16 +23,16 @@ I am a B.Sc. Computer Science student at **RCC Institute of Information Technolo
 *   **Core Systems**: Asynchronous WebSocket ingestion (Fyers API) with sub-100ms processing latency, vectorized technical indicator pipelines (Pandas/NumPy), and SQLite WAL concurrency.
 *   **Infrastructure**: Hosted 24/7 on AWS EC2, managed via `systemd` service daemons behind an Nginx reverse proxy.
 *   [👉 View Repository](https://github.com/Mat-rixMJ/Smart-Trade)
-*   **Multi-Regime Backtesting & Out-of-Sample Performance (God Mode v15 Pro vs. Baseline)**:
-    *God Mode Pro leverages an ML-based confidence filter to bypass high-fee/flat-market noise (runs include exact Dhan intraday transaction fees and 0.05% slippage):*
+*   **Multi-Regime Backtesting & Out-of-Sample Performance Comparison**:
+    *Optimized setups (v8 and v15 Pro) utilize an ML-based confidence filter to bypass high-fee/flat-market noise (zero-slippage benchmark with exact Dhan transaction costs):*
     
-    | Regime (Period) | Baseline Trades (WR) | God Mode Trades (WR) | Baseline Return (DD) | God Mode Return (DD) | Status |
-    | :--- | :---: | :---: | :---: | :---: | :---: |
-    | **Crash 2020** | 546 (48.0%) | 377 (65.3%) | -83.3% (69.3%) | **+164.2% (8.5%)** | 🟢 PASS |
-    | **Bull 2021** | 586 (41.6%) | 361 (62.3%) | -93.0% (94.6%) | **+98.1% (5.7%)** | 🟢 PASS |
-    | **Bear 2022** | 619 (52.0%) | 346 (72.5%) | -60.1% (57.6%) | **+158.0% (3.8%)** | 🟢 PASS |
-    | **Sideways 2023** | 728 (42.4%) | 447 (59.1%) | -82.3% (95.2%) | **+46.8% (9.2%)** | 🟢 PASS |
-    | **Paper Trade (OOS)** | 79 (51.9%) | 42 (69.0%) | -3.4% (8.8%) | **+19.6% (3.5%)** | 🟢 PASS |
+    | Regime (Period) | Baseline Return (DD) | v8 Exp Return (DD) | v15 Pro Return (DD) | v15 Pro Status |
+    | :--- | :---: | :---: | :---: | :---: |
+    | **Crash 2020** | -83.3% (69.3%) | **+195.7% (11.1%)** | **+196.8% (4.1%)** | 🟢 PASS |
+    | **Bull 2021** | -93.0% (94.6%) | **+153.7% (20.3%)** | **+95.1% (7.0%)** | 🟢 PASS |
+    | **Bear 2022** | -60.1% (57.6%) | **+231.9% (13.6%)** | **+114.4% (6.6%)** | 🟢 PASS |
+    | **Sideways 2023** | -82.3% (95.2%) | **+124.4% (30.4%)** | **+78.8% (5.5%)** | 🟢 PASS |
+    | **Paper Trade (OOS)** | -3.4% (8.8%) | **+10.7% (16.8%)** | **+17.6% (4.6%)** | 🟢 PASS |
 
 #### 🛠️ **DevTracker** — *AI-Powered Developer Operations Platform*
 *Full-stack serverless developer metrics and sprint tracking dashboard.*
