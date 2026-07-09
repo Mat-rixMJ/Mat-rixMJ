@@ -7,38 +7,78 @@
 </p>
 
 ### 💫 About Me
-I am a B.Sc. Computer Science student at **RCC Institute of Information Technology** (Expected 2027) based in Kolkata, India. I specialize in building **low-latency data systems, quantitative trading engines, and full-stack AI SaaS platforms**.
+I am a B.Sc. Computer Science student at **RCC Institute of Information Technology** (Expected 2027) based in Kolkata, India. I specialize in building **low-latency data systems, quantitative trading engines, and autonomous AI agent orchestrations**.
 
 * 🏆 **TCS CodeVita Global Rank 674**
-* 🚀 Passionate about high-throughput event-driven systems and LLM orchestration.
+* 🚀 Passionate about high-throughput event-driven architectures and production-grade LLM workflows.
 * 🎓 Actively seeking **Data Engineering, Full-Stack, or Software Development Internships**.
 
 ---
 
-### 🚀 Highlighted Projects
+### 🔥 Featured Projects
 
-#### 📈 **Algodhan / Smart-Trade** — *Quant ETL Pipeline & Algorithmic Execution Engine*
-*Production-grade automated quantitative trading platform executing high-probability breakout strategies on NSE equities.*
-*   **Live Demo**: [smtrade.space](http://smtrade.space) (Interactive Streamlit Dashboard)
-*   **Core Systems**: Asynchronous WebSocket ingestion (Fyers API) with sub-100ms processing latency, vectorized technical indicator pipelines (Pandas/NumPy), and SQLite WAL concurrency.
-*   **Infrastructure**: Hosted 24/7 on AWS EC2, managed via `systemd` service daemons behind an Nginx reverse proxy.
+#### 🤖 [CrowdWisdomTrading Marketing Agents](https://github.com/Mat-rixMJ/Agent-collector)
+*An autonomous 4-agent marketing pipeline executing competitor research, ad scraping & creation, influencer outreach, and content distribution. Runs end-to-end with a single command.*
+
+```
+┌─────────────────────────────────────────────────────────────┐
+│                     main.py (Orchestrator)                  │
+│         Poll-and-dispatch loop + Kanban board mgmt          │
+├──────────┬──────────┬─────────────────┬─────────────────────┤
+│ Marketing│   Ads    │   Influencer    │     Content          │
+│ Manager  │ Manager  │   Outreach      │    Repurposer        │
+├──────────┴──────────┴─────────────────┴─────────────────────┤
+│                    Shared Tool Layer                          │
+│  apify_client │ llm_client │ kanban │ memory │ telegram_bot  │
+└─────────────────────────────────────────────────────────────┘
+```
+
+##### **Agent Architecture & Pipeline Roles**
+| Agent | Core Objective & Deliverables |
+| :--- | :--- |
+| **🤖 Marketing Manager** | Competitor intelligence (5 briefs), positioning gap extraction, and strategic audience segmentation. |
+| **✍️ Ads Manager** | Scrapes Meta Ads Library, extracts concepts, generates 3 psychological variants, and auto-revises via A/B scoring. |
+| **📧 Influencer Outreach** | Discovers 70+ channels, extracts recent video titles, and drafts highly personalized outreach campaigns. |
+| **♻️ Content Repurposer**| Fetches YouTube transcripts, extracts key insights, and generates X threads, LinkedIn posts, and video scripts. |
+
+##### **Key Features & Capabilities**
+*   ⚡ **Hermes-Native Workflows**: Built following the open agentic specification, allowing swappable LLM execution across OpenRouter, NVIDIA build, and local Ollama.
+*   🧠 **State & Deduplication Memory**: Remembers processed videos, competitors, and influencers to cut repeat execution times by 50%.
+*   🎯 **Feedback-Driven Optimization**: Closes the creative loop by grading ad scripts and automatically revising those scoring under 40/50.
+*   📲 **Interactive Telegram Hub**: Supports conversational queries for stats (`/status`), scorecards (`/score`), and on-demand influencer campaigns.
+
+*   [👉 View Repository](https://github.com/Mat-rixMJ/Agent-collector)
+
+---
+
+#### 📈 [Algodhan PropFirm Trading System](https://github.com/Mat-rixMJ/Smart-Trade)
+*A systematic Gold (XAUUSD) scalping engine built to pass and sustain prop-firm challenges. Validated across 10 years of out-of-sample data, stress-tested across 5 dimensions, and deployed live with sub-second execution.*
+
+##### **Strategy & Execution Performance**
+| Metric | 10-Year OOS Walk-Forward (2016-2026) | 2-Year Walk-Forward (2024-2026) | Live IC Markets Demo (July 5-9) |
+| :--- | :---: | :---: | :---: |
+| **Total Trades** | 5,471 | 854 | 16 |
+| **Net Profit** | **+$119,133 (+1,986%)** | **+$13,543 (+226%)** | **+$325.74** |
+| **Profit Factor** | **2.68** | **2.42** | **2.28** |
+| **Win Rate** | **64.6%** | **62.9%** | **56.3%** |
+| **Max Drawdown** | **2.58%** | **2.89%** | *N/A (No major drawdowns)* |
+
+##### **Key Features & Safety Protocols**
+*   ⏱️ **Sub-Second Execution**: Achieved sub-second tick processing and placement via the MetaTrader 5 API hosted on AWS EC2.
+*   🛡️ **FundedNext Compliance**: SQLite-persisted risk engine enforcing 4% daily loss / 8% max loss circuit breakers, weekend auto-flattening, and leverage/margin ceilings.
+*   📊 **Intrabar Ratcheting Stop**: Multi-stage trailing stop updates on every tick to lock in profits at 0.5R and trailing jumps, preventing trend-reversal bleed.
+*   🧪 **Adversarial Stress Testing**: Passed 5-dimensional testing including cost stress (3x costs), parameter robustness, and 10,000-run Monte Carlo simulations.
+
 *   [👉 View Repository](https://github.com/Mat-rixMJ/Smart-Trade)
-*   **Multi-Regime Backtesting & Out-of-Sample Performance Comparison**:
-    *Optimized setups (v8 and v15 Pro) utilize an ML-based confidence filter to bypass high-fee/flat-market noise (zero-slippage benchmark with exact Dhan transaction costs):*
-    
-    | Regime (Period) | Baseline Return (DD) | v8 Exp Return (DD) | v15 Pro Return (DD) | v15 Pro Status |
-    | :--- | :---: | :---: | :---: | :---: |
-    | **Crash 2020** | -83.3% (69.3%) | **+195.7% (11.1%)** | **+196.8% (4.1%)** | 🟢 PASS |
-    | **Bull 2021** | -93.0% (94.6%) | **+153.7% (20.3%)** | **+95.1% (7.0%)** | 🟢 PASS |
-    | **Bear 2022** | -60.1% (57.6%) | **+231.9% (13.6%)** | **+114.4% (6.6%)** | 🟢 PASS |
-    | **Sideways 2023** | -82.3% (95.2%) | **+124.4% (30.4%)** | **+78.8% (5.5%)** | 🟢 PASS |
-    | **Paper Trade (OOS)** | -3.4% (8.8%) | **+10.7% (16.8%)** | **+17.6% (4.6%)** | 🟢 PASS |
 
-#### 🛠️ **DevTracker** — *AI-Powered Developer Operations Platform*
-*Full-stack serverless developer metrics and sprint tracking dashboard.*
-*   **Core Systems**: Next.js serverless app, JWT authentication, and OpenRouter API integration routing across Qwen3, Gemini 2.5 Flash, and Llama.
-*   **Features**: Real-time GitHub sync (commits, branches, deployment) and interactive Kanban board via REST APIs.
-*   [👉 View Repository](https://github.com/Mat-rixMJ/DevTracker)
+---
+
+### 🛠️ More Projects
+
+*   **🇮🇳 [Algodhan NSE Bot](https://github.com/Mat-rixMJ/Algodhan) — *Multi-Strategy Algorithmic Trading Platform***
+    *   An automated trading platform executing 3 parallel strategy bots on Indian equities (NSE). Solved REST API rate limits by building a centralized caching candle daemon (`candle_service.py`), implemented pessimistic NSE transaction costs (brokerage, STT, exchange fees), and collects microstructure feature data into SQLite for offline ML training.
+*   **🛠️ [DevTracker](https://github.com/Mat-rixMJ/DevTracker) — *AI-Powered Sprint & DevOps Tracker***
+    *   A Next.js serverless sprint metrics dashboard utilizing OpenRouter to route developer updates across Qwen, Gemini, and Llama. Syncs real-time GitHub commits, branches, and deployments via REST APIs onto an interactive Kanban board.
 
 ---
 
@@ -60,14 +100,15 @@ I am a B.Sc. Computer Science student at **RCC Institute of Information Technolo
       <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
       <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/>
       <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socket.io&logoColor=white" alt="WebSockets"/>
-      <img src="https://img.shields.io/badge/ETL_Pipelines-FF6F00?style=flat-square" alt="ETL"/>
+      <img src="https://img.shields.io/badge/Backtesting-FF6F00?style=flat-square" alt="Backtesting"/>
     </td>
   </tr>
   <tr>
     <td valign="top" width="50%">
-      <h4>🤖 AI & LLM Orchestration</h4>
+      <h4>🤖 AI & Agentic Orchestration</h4>
+      <img src="https://img.shields.io/badge/Hermes_Agent-000000?style=flat-square" alt="Hermes Agent"/>
       <img src="https://img.shields.io/badge/OpenRouter-000000?style=flat-square" alt="OpenRouter"/>
-      <img src="https://img.shields.io/badge/Gemini_2.5_Flash-8E75C2?style=flat-square&logo=google-gemini&logoColor=white" alt="Gemini"/>
+      <img src="https://img.shields.io/badge/Gemini-8E75C2?style=flat-square&logo=google-gemini&logoColor=white" alt="Gemini"/>
       <img src="https://img.shields.io/badge/Llama_&_Qwen-0052CC?style=flat-square" alt="Llama/Qwen"/>
       <img src="https://img.shields.io/badge/Prompt_Engineering-FFCA28?style=flat-square&logoColor=black" alt="Prompt Engineering"/>
     </td>
